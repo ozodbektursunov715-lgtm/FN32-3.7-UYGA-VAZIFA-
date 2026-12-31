@@ -1,0 +1,5 @@
+Ali 85
+   Vali 65
+   Hasan 92
+   Sobir 45
+   Akmal 78

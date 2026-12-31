@@ -1,0 +1,4 @@
+ Olma 12000
+   Banan 18000
+   Nok 15000
+   Uzum 25000
